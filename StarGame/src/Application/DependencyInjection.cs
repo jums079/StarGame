@@ -10,7 +10,9 @@ public static class DependencyInjection
         this IServiceCollection services)
     {
         services.AddScoped<IGameService, GameService>();
-        services.AddScoped<AddFavoriteHandler>();
+        services.AddScoped<AddLibraryGameHandler>();
+        services.AddScoped<GetLibraryGamesHandler>();
+        services.AddScoped<RemoveLibraryGameHandler>();
 
         return services;
     }

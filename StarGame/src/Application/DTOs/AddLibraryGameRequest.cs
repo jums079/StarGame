@@ -2,7 +2,7 @@ using System.Text.Json.Serialization;
 
 namespace StarGame.Application.DTOs;
 
-public class AddFavoriteRequest
+public class AddLibraryGameRequest
 {
     public int GameId { get; set; }
     public string GameName { get; set; } = string.Empty;

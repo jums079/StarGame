@@ -10,7 +10,7 @@ public static class DependencyInjection
         this IServiceCollection services)
     {
         services.AddHttpClient<IRawgApiProvider, RawgApiProvider>();
-        services.AddSingleton<IFavoriteRepository, InMemoryFavoriteRepository>();
+        services.AddSingleton<ILibraryGameRepository, InMemoryLibraryGameRepository>();
 
         return services;
     }
